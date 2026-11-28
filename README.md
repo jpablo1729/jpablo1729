@@ -56,30 +56,6 @@ I'm a **Software Developer** with a PhD in Physics and extensive experience in b
 
 ---
 
-## 📂 Featured Projects
-
-### 🏗️ Asset Tracker Microservice
-[![Asset Tracker Backend](https://github-readme-stats.vercel.app/api/pin/?username=jpablo1729&repo=asset-tracker-microservice&theme=dark)](https://github.com/jpablo1729/asset-tracker-microservice)
-
-Full backend service for industrial asset management with:
-- Spring Boot RESTful API
-- Keycloak OAuth2 authentication
-- PostgreSQL with JPA/Hibernate
-- Docker containerization
-- Microservices architecture
-
-### 🖥️ Asset Tracker UI
-[![Asset Tracker UI](https://github-readme-stats.vercel.app/api/pin/?username=jpablo1729&repo=asset-tracker-ui&theme=dark)](https://github.com/jpablo1729/asset-tracker-ui)
-
-Modern React frontend for the Asset Tracker system:
-- React 18 with TypeScript
-- Keycloak authentication integration
-- Dashboard with real-time statistics
-- Interactive map with Leaflet
-- Tailwind CSS for styling
-
----
-
 ## 💼 Professional Experience
 
 ### Digital Development Consultant
